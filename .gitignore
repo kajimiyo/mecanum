@@ -1,0 +1,25 @@
+# Private local network settings
+vit_wifi_local.h
+.env
+.env.*
+*.pem
+*.key
+# IDE and generated files
+.idea/
+.vscode/
+.mxproject
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+CMakeUserPresets.json
+*.elf
+*.bin
+*.map
+*.obj
+*.o
+*.log
+*.hex
+!firmware/mecanum_control.hex
+!firmware/mecanum_video.hex
